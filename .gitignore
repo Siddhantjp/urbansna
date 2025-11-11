@@ -1,0 +1,12 @@
+# Ignore Python cache and environment folders
+__pycache__/
+*.pyc
+venv/
+.env/
+
+# Ignore temporary outputs
+*.html
+*.csv
+input.csv
+output.csv
+amenity_equity_map.html
